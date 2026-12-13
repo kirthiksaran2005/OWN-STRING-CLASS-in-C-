@@ -1,4 +1,4 @@
-# Implement Your Own String Class in C++
+# Implement Our Own String Class in C++
 
 ## Project Description
 
